@@ -26,7 +26,7 @@ def index():
             
         shorteneds[short_url] = long_url
         
-        return f"Shortened URL: {request.url_root}/{short_url}"
+        return f"Shortened URL: {request.url_root}{short_url}"
     return render_template("index.html")
 
 
