@@ -1,0 +1,17 @@
+[project]
+name = "yaus"
+version = "0.1.0"
+description = "Yet another URL Shortener"
+authors = [
+    {name = "Cauan Nascimento"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask (>=3.1.3,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
